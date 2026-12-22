@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.hfcache/
+
+# catalogue data, customer questions, leads - never commit
+knowledge/*
+!knowledge/expert_knowledge.example.jsonl
+
+web/assets/
